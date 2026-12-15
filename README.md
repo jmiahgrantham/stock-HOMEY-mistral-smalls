@@ -1,6 +1,11 @@
 # stock-HOMEY-mistral-smalls
 
-Scores equities from financial statement snapshots or research files (`.html`, `.htm`, `.txt`, `.md`, `.pdf`) using a local Ollama model (`mistral-small:latest` by default via `BUDDY_MODEL`).
+Local, zero-API-cost equity screening and fundamental grading using Ollama (`mistral-small:latest` by default via `BUDDY_MODEL`). Parses financial statement snapshots and research files (`.html`, `.htm`, `.txt`, `.md`, `.pdf`) and outputs structured JSON grades and rankings without sending watchlists or filings to third-party cloud APIs.
 
-## Feedback & Tweaks Welcome
-Open an issue or PR if you spot ways to improve prompt structure, JSON parsing/validation, scoring weights, or error handling.
+## Quick Start
+
+1. **Pull the model in Ollama:**
+   ```bash
+   ollama pull mistral-small:latest
+pip install requests beautifulsoup4 pypdf
+python3 score_stocks_v2.py
