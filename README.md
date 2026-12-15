@@ -7,5 +7,13 @@ Local, zero-API-cost equity screening and fundamental grading using Ollama (`mis
 1. **Pull the model in Ollama:**
    ```bash
    ollama pull mistral-small:latest
-pip install requests beautifulsoup4 pypdf
-python3 score_stocks_v2.py
+   pip install requests beautifulsoup4 pypdf
+   python3 score_stocks_v2.py
+   {
+  "ticker": "NVDA",
+  "score": 88,
+  "category": "Growth / Tech",
+  "bull_case": "Strong revenue acceleration, expanding gross margins, fortress balance sheet.",
+  "risk_flags": ["High valuation multiple", "Customer concentration"]
+}
+   
